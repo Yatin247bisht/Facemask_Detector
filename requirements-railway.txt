@@ -1,0 +1,9 @@
+# Runtime dependencies for Railway's Docker image. Train the model separately;
+# mount its generated .keras file and metadata.json at /app/artifacts/models.
+numpy>=1.26,<2.2
+Pillow>=10.0
+scikit-learn>=1.4
+tensorflow>=2.15,<2.20
+streamlit>=1.38,<2
+opencv-python-headless>=4.8
+streamlit-webrtc>=0.47,<1

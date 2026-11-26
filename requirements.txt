@@ -1,0 +1,6 @@
+numpy>=1.26,<2.2
+Pillow>=10.0
+scikit-learn>=1.4
+tensorflow>=2.15,<2.20
+jupyter>=1.0
+streamlit>=1.38,<2
